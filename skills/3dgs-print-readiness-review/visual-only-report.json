@@ -1,0 +1,213 @@
+{
+  "review_mode": "visual_only",
+  "disposition": "needs_geometry_evidence",
+  "scope": "First/middle/last frame sampling of five published English GIF demonstrations. No mesh or texture package inspected. No mesh operations executed.",
+  "inputs": {
+    "assets": [
+      "lion",
+      "portrait",
+      "character",
+      "horse",
+      "collection"
+    ],
+    "mesh_available": false,
+    "units": null,
+    "target_dimensions": null,
+    "printer": null,
+    "material": null
+  },
+  "criteria": [],
+  "tool_operations": [],
+  "findings": [
+    {
+      "id": "VIS-01",
+      "asset_id": "lion",
+      "domain": "appearance",
+      "status": "observed",
+      "finding": "Mane volume and body silhouette are recognizable in sampled digital and physical views. Angles differ; no registered or dimensional comparison.",
+      "evidence": [
+        {
+          "source": "https://raw.githubusercontent.com/Mugen3DDev/3dgs-interactive-visual-content/fb6f54ed91b735b3e5f2aa12a2d726e8808aee7d/articles/3dgs-printing-02-lion-compare.gif",
+          "stage": "3dgs_preview",
+          "sha256": "68e438386a7ae397e5c1702225602236a0265891751e8c4a5859de5f60240795",
+          "frame_index": 45,
+          "time_ms": 4500,
+          "panel": "3DGS Preview",
+          "locator": "Zero-based frame 45 in fixed-commit GIF; panel as labeled"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/Mugen3DDev/3dgs-interactive-visual-content/fb6f54ed91b735b3e5f2aa12a2d726e8808aee7d/articles/3dgs-printing-02-lion-compare.gif",
+          "stage": "physical_print",
+          "sha256": "68e438386a7ae397e5c1702225602236a0265891751e8c4a5859de5f60240795",
+          "frame_index": 45,
+          "time_ms": 4500,
+          "panel": "Full-Color Print",
+          "locator": "Zero-based frame 45 in fixed-commit GIF; panel as labeled"
+        }
+      ],
+      "measurement": null,
+      "criterion": null,
+      "priority": "information",
+      "next_action": "Align viewpoints for closer appearance comparison; obtain actual mesh for relief measurement."
+    },
+    {
+      "id": "VIS-02",
+      "asset_id": "portrait",
+      "domain": "appearance",
+      "status": "observed",
+      "finding": "Dark hair, projecting floral ornament contours and red-and-gold collar regions are visible in sampled physical views.",
+      "evidence": [
+        {
+          "source": "https://raw.githubusercontent.com/Mugen3DDev/3dgs-interactive-visual-content/fb6f54ed91b735b3e5f2aa12a2d726e8808aee7d/articles/3dgs-printing-03-portrait-compare.gif",
+          "stage": "physical_print",
+          "sha256": "9b1ad975bf5c8ce5f5e32bd5ab1d86e97e81346fd230a3e5312b5a8793c0d8d7",
+          "frame_index": 0,
+          "time_ms": 0,
+          "panel": "Full-Color Print",
+          "locator": "Zero-based frame 0 in fixed-commit GIF; panel as labeled"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/Mugen3DDev/3dgs-interactive-visual-content/fb6f54ed91b735b3e5f2aa12a2d726e8808aee7d/articles/3dgs-printing-03-portrait-compare.gif",
+          "stage": "physical_print",
+          "sha256": "9b1ad975bf5c8ce5f5e32bd5ab1d86e97e81346fd230a3e5312b5a8793c0d8d7",
+          "frame_index": 89,
+          "time_ms": 8900,
+          "panel": "Full-Color Print",
+          "locator": "Zero-based frame 89 in fixed-commit GIF; panel as labeled"
+        }
+      ],
+      "measurement": null,
+      "criterion": null,
+      "priority": "information",
+      "next_action": "Inspect ornaments at physical scale and use controlled lighting for any quantitative color assessment."
+    },
+    {
+      "id": "VIS-03",
+      "asset_id": "character",
+      "domain": "appearance",
+      "status": "observed",
+      "finding": "Green hood/clothing and pale hair regions remain recognizable in a sampled side/three-quarter physical view.",
+      "evidence": [
+        {
+          "source": "https://raw.githubusercontent.com/Mugen3DDev/3dgs-interactive-visual-content/fb6f54ed91b735b3e5f2aa12a2d726e8808aee7d/articles/3dgs-printing-04-character-compare.gif",
+          "stage": "physical_print",
+          "sha256": "1bd7176c67e8d973e83d55256de54df4f1fd7776a94e1ab183cab72a26bb0a42",
+          "frame_index": 45,
+          "time_ms": 4500,
+          "panel": "Full-Color Print",
+          "locator": "Zero-based frame 45 in fixed-commit GIF; panel as labeled"
+        }
+      ],
+      "measurement": null,
+      "criterion": null,
+      "priority": "information",
+      "next_action": "Match front/side views before identifying a local shape discrepancy."
+    },
+    {
+      "id": "VIS-04",
+      "asset_id": "horse",
+      "domain": "appearance",
+      "status": "observed",
+      "finding": "Sampled physical close-ups show projecting mane tips and separated silhouette contours; no input/digital panel appears in this GIF.",
+      "evidence": [
+        {
+          "source": "https://raw.githubusercontent.com/Mugen3DDev/3dgs-interactive-visual-content/fb6f54ed91b735b3e5f2aa12a2d726e8808aee7d/articles/3dgs-printing-06-horse-detail.gif",
+          "stage": "physical_print",
+          "sha256": "937d3063b65ede37fe4073fd5f95a7db8744bceed95406807b1be528a6d56346",
+          "frame_index": 0,
+          "time_ms": 0,
+          "panel": "Physical Detail",
+          "locator": "Zero-based frame 0 in fixed-commit GIF; panel as labeled"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/Mugen3DDev/3dgs-interactive-visual-content/fb6f54ed91b735b3e5f2aa12a2d726e8808aee7d/articles/3dgs-printing-06-horse-detail.gif",
+          "stage": "physical_print",
+          "sha256": "937d3063b65ede37fe4073fd5f95a7db8744bceed95406807b1be528a6d56346",
+          "frame_index": 30,
+          "time_ms": 3000,
+          "panel": "Physical Detail",
+          "locator": "Zero-based frame 30 in fixed-commit GIF; panel as labeled"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/Mugen3DDev/3dgs-interactive-visual-content/fb6f54ed91b735b3e5f2aa12a2d726e8808aee7d/articles/3dgs-printing-06-horse-detail.gif",
+          "stage": "physical_print",
+          "sha256": "937d3063b65ede37fe4073fd5f95a7db8744bceed95406807b1be528a6d56346",
+          "frame_index": 59,
+          "time_ms": 5900,
+          "panel": "Physical Detail",
+          "locator": "Zero-based frame 59 in fixed-commit GIF; panel as labeled"
+        }
+      ],
+      "measurement": null,
+      "criterion": null,
+      "priority": "information",
+      "next_action": "Obtain mesh, units and material limits before thickness or strength conclusions."
+    },
+    {
+      "id": "VIS-05",
+      "asset_id": "collection",
+      "domain": "appearance",
+      "status": "observed",
+      "finding": "The time-compressed collection presents different physical views of the lion, portrait and character.",
+      "evidence": [
+        {
+          "source": "https://raw.githubusercontent.com/Mugen3DDev/3dgs-interactive-visual-content/fb6f54ed91b735b3e5f2aa12a2d726e8808aee7d/articles/3dgs-printing-05-print-collection.gif",
+          "stage": "physical_print",
+          "sha256": "eac96b1793a6d47a0f66b9faec2a42966a831ab35852750dc20ae6c657b91d8e",
+          "frame_index": 0,
+          "time_ms": 0,
+          "panel": "Lion / Portrait bust / Stylized character",
+          "locator": "Zero-based frame 0 in fixed-commit GIF; panel as labeled"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/Mugen3DDev/3dgs-interactive-visual-content/fb6f54ed91b735b3e5f2aa12a2d726e8808aee7d/articles/3dgs-printing-05-print-collection.gif",
+          "stage": "physical_print",
+          "sha256": "eac96b1793a6d47a0f66b9faec2a42966a831ab35852750dc20ae6c657b91d8e",
+          "frame_index": 40,
+          "time_ms": 4000,
+          "panel": "Lion / Portrait bust / Stylized character",
+          "locator": "Zero-based frame 40 in fixed-commit GIF; panel as labeled"
+        },
+        {
+          "source": "https://raw.githubusercontent.com/Mugen3DDev/3dgs-interactive-visual-content/fb6f54ed91b735b3e5f2aa12a2d726e8808aee7d/articles/3dgs-printing-05-print-collection.gif",
+          "stage": "physical_print",
+          "sha256": "eac96b1793a6d47a0f66b9faec2a42966a831ab35852750dc20ae6c657b91d8e",
+          "frame_index": 79,
+          "time_ms": 7900,
+          "panel": "Lion / Portrait bust / Stylized character",
+          "locator": "Zero-based frame 79 in fixed-commit GIF; panel as labeled"
+        }
+      ],
+      "measurement": null,
+      "criterion": null,
+      "priority": "information",
+      "next_action": "Do not treat the excerpt as calibrated or exhaustive angular coverage."
+    },
+    {
+      "id": "GEO-01",
+      "asset_id": "all",
+      "domain": "geometry",
+      "status": "unverified",
+      "finding": "No inspectable mesh, units, dimensions or vendor criteria were supplied. Watertightness, topology, intersections, thickness and clearances were not measured.",
+      "evidence": [],
+      "measurement": null,
+      "criterion": null,
+      "priority": "high",
+      "next_action": "Obtain actual mesh/textures, scale and current printer/material requirements, then execute documented geometry checks."
+    }
+  ],
+  "unverified": [
+    "Watertightness and boundary/non-manifold topology",
+    "Intersections, normals and degenerate elements",
+    "Millimeter dimensions, wall thickness and clearances",
+    "Texture package, UV correctness and exact color accuracy",
+    "Support/orientation requirements for a named printing process",
+    "Ground-truth accuracy of inferred back/occluded regions"
+  ],
+  "next_actions": [
+    "Obtain the actual mesh and textures with units and intended dimensions.",
+    "Obtain the named printing vendor/material criteria.",
+    "Inspect topology and vulnerable geometry; record tool/version, method, units and result.",
+    "Recheck detail retention after any proposed repair or decimation."
+  ]
+}
