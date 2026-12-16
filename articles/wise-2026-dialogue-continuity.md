@@ -48,4 +48,3 @@ For a constant frame rate, the time of frame *n* relative to the first frame is 
 
 [World Labs’ Atlas report](https://worldlabs.ai/blog/atlas-paper) studies how 2D pretraining affects 3D prediction. In the 5B depth ablation, mean AbsRel across five datasets fell from 0.136 to 0.0630 with image generation and novel-view synthesis pretraining. A depth error metric cannot tell an editor whether a character finished a word before the reverse shot. That is why this checklist includes a timing log.
 
-Prepared by the Mugen3D team at Sumeru AI. AI assisted with translation, editing and English media localization.
