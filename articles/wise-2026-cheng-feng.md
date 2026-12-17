@@ -1,9 +1,5 @@
 # Sumeru AI CEO Cheng Feng on Next-Generation General-Purpose Visual Content Creation — One Set of 3D Assets for Both Video and Games | 36Kr WISE 2026 Kings of Business Conference
 
-By Weilai Yike, [36Kr](https://36kr.com/p/4093082128335363)
-
-December 1, 2026, 10:58 a.m.
-
 Cheng Feng of Sumeru AI shares his vision for technology that makes interactive 3D content easy to create.
 
 In 2026, the business world is moving from identifying trends to answering questions. From November 26 to 28, 36Kr held the WISE 2026 Kings of Business Conference in Yizhuang, Beijing, under the theme “Call Me by My Name.” In our 14th year, we extended the conference to three days for the first time. At a time when moving fast has become second nature, we wanted to put individual people and companies back at the center of the business story.
